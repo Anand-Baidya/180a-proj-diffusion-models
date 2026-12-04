@@ -1,0 +1,20 @@
+name: dsc180a-diffusion
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch>=2.1
+      - torchvision>=0.16
+      - numpy
+      - scipy
+      - pandas
+      - matplotlib
+      - scikit-learn
+      - pillow
+      - tqdm
+      - datasets
+      - transformers
+      - gdown
+      - pytorch-fid

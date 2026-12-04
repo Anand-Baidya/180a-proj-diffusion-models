@@ -67,6 +67,8 @@ Colab (Python 3.12), which already has most of them; the notebooks install the r
 pip install -r requirements.txt
 ```
 
+Or with conda, which also installs Python 3.12: `conda env create -f environment.yml`, then `conda activate dsc180a-diffusion`.
+
 | Part | Hardware | Time |
 |---|---|---|
 | Replication | GPU; we used an NVIDIA A100 (Colab Pro) | 3 to 4 hours |
@@ -113,6 +115,8 @@ from google.colab import drive; drive.mount('/content/drive')
 | `--real-control` | runs the evaluator on the 10,000 real test images, as a control (GPU) |
 | `--out` | output folder; default `<root>/similarity` |
 | `--recompute` | ignores distances and confusion matrices saved by an earlier run |
+
+From the repository root, `./run.sh similarity <root>` runs the same command with both GPU flags.
 
 Without the two GPU flags it runs on a CPU in about two minutes. The Mantel permutations use a fixed seed
 (`--seed 0`), so the output is the same on every run. It writes:
