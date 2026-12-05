@@ -482,8 +482,8 @@ def plot_pairs(plt, D: np.ndarray, measure: str, confusions: dict, stats: pd.Dat
         ax.scatter(x, y, s=36, color=MARK, edgecolor="white", linewidth=0.8, zorder=3)
         ax.set_ylim(bottom=0, top=max(y.max() * 1.08, 1))
         row = stats[(stats.method == key) & (stats.measure == measure)].iloc[0]
-        ax.set_title(f"{METHODS[key]}\nρ = {row.pair_spearman:.2f}, Mantel p = {row.pair_mantel_p:.3f}",
-                     fontsize=8.5)
+        ptxt = "p < 0.001" if row.pair_mantel_p < 0.001 else f"p = {row.pair_mantel_p:.3f}"
+        ax.set_title(f"{METHODS[key]}\nρ = {row.pair_spearman:.2f}, Mantel {ptxt}", fontsize=8.5)
         ax.set_xlabel(f"Fréchet distance ({MEASURES[measure]})")
     axes[0][0].set_ylabel("confusion between the pair (%)")
     fig.tight_layout()
