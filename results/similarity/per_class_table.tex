@@ -1,0 +1,20 @@
+\begin{tabular}{lrrrrrrll}
+\toprule
+ & & \multicolumn{4}{c}{Ours: accuracy (\%)} & Paper & & \\
+\cmidrule(lr){3-6}
+Class & RFM AUC & NA, $\lambda{=}3$ & NA, $\lambda{=}8$ & RFM-only & NA-RFM & NA-RFM & Nearest class & NA-RFM's top wrong label (\%) \\
+\midrule
+airplane & 0.935 & 76.2 & 96.5 & 94.5 & 99.6 & 95.5 & ship & frog (0.4) \\
+automobile & 0.969 & 60.2 & 70.3 & 100.0 & 99.6 & 98.1 & truck & frog (0.4) \\
+bird & 0.883 & 41.0 & 60.9 & 93.0 & 96.9 & 96.2 & deer & frog (2.7) \\
+cat & 0.850 & 49.6 & 66.8 & 98.8 & 99.2 & 97.2 & dog & deer (0.4) \\
+deer & 0.876 & 60.9 & 83.6 & 96.5 & 99.6 & 98.4 & horse & cat (0.4) \\
+dog & 0.884 & 60.2 & 77.0 & 99.2 & 98.0 & 92.1 & cat & cat (1.6) \\
+frog & 0.946 & 71.1 & 93.8 & 96.5 & 99.2 & 94.6 & bird & cat (0.4) \\
+horse & 0.894 & 63.7 & 91.4 & 98.8 & 98.4 & 99.4 & deer & frog (0.8) \\
+ship & 0.941 & 77.3 & 88.3 & 92.6 & 89.8 & 96.9 & airplane & airplane (9.4) \\
+truck & 0.944 & 57.8 & 68.8 & 92.6 & 84.0 & 97.4 & automobile & automobile (6.2) \\
+\midrule
+mean & 0.912 & 61.8 & 79.7 & 96.2 & 96.4 & 96.6 & & \\
+\bottomrule
+\end{tabular}
